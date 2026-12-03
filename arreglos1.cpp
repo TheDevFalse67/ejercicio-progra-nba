@@ -16,13 +16,13 @@ int main() {
 		cin >> n;
 	} while (n < 1 || n > 10);
 
-	// pedir datos del arreglo a
+	//pedir datos del arreglo a
 	for (i = 0; i < n; i++) {
 		cout << "ingrese el valor del arreglo a en la posicion : " << i + 1 << endl;
 		cin >> arregloa[i];
 	}
 
-	// pedir datos del arreglo b
+	//pedir datos del arreglo b
 	for (i = 0; i < n; i++) {
 		cout << "ingrese el valor del arreglo b en la posicion : " << i + 1 << endl;
 		cin >> arreglob[i];
@@ -39,7 +39,7 @@ int main() {
 	}
 
 	int posicion;
-	// ingresar posicion (0 a n) en arreglo a para insertar arreglob
+	//ingresar posicion de  0 a n en arreglo para insertar arreglob
 	do {
 		cout << "ingresar posicion en arreglo a para add arreglob (0 a " << n << ")" << endl;
 		cin >> posicion;
@@ -56,7 +56,7 @@ int main() {
 		arregloa[posicion + i] = arreglob[i];
 	}
 
-	// imprimir arregloa resultante
+	//imprimir arregloa resultante
 	for (i = 0; i < n * 2; i++) {
 		cout << arregloa[i] << endl;
 	}
